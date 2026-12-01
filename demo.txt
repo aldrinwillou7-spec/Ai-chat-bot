@@ -1,0 +1,2 @@
+Move from a single task to a project spanning repositories without losing context. 
+Bring in the tools you use, automate recurring work, and decide what ships.
